@@ -1,6 +1,6 @@
 # Welcome to the coursework wiki!
 
-[Coursework Requirements](.git_assets/coursework_requirements.pdf)
+[Coursework Requirements](/.git_assets/coursework_requirements.pdf)
 
 ## How To Run Docker
 
