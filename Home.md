@@ -1,5 +1,7 @@
 # Welcome to the coursework wiki!
 
+[Coursework Requirements](.git_assets/coursework_requirements.pdf)
+
 ## How To Run Docker
 
 1. `docker build -t checkmate:1.0 .`
