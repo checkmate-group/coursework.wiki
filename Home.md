@@ -17,7 +17,10 @@ function example_function_name() {
 
 
 ## How To Run Docker
+1. `docker-compose up --build`
 
+
+_Only needed for v1.0.0 (Sprint 1)_
 1. `docker build -t checkmate:1.0 .`
 2. `docker run -p 5000:8080 [Image ID]`
 
