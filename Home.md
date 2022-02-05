@@ -2,6 +2,20 @@
 
 [Coursework Requirements](../tree/main/.git_assets/coursework_requirements.pdf)
 
+# Style Guide
+### Folder Names
+`folder`
+`example_folder_name`
+
+## Code
+### Function Names
+<code>
+function example_function_name() {
+     return "Hello, World!;
+}
+</code>
+
+
 ## How To Run Docker
 
 1. `docker build -t checkmate:1.0 .`
