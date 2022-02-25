@@ -11,13 +11,12 @@ Anyone developing the code **must** follow this guide to ensure the code follows
 ## How to build and run the project first-time
 1. `docker-compose up --build`
 
-## How to rebuild specific docker image only
-1. `docker compose build <image name>`
-
-
-_Only needed for v1.0.0 (Sprint 1)_
+_Warning: Old command usage for deprecated version_
 1. `docker build -t checkmate:1.0 .`
 2. `docker run -p 5000:8080 [Image ID]`
+
+## How to rebuild specific docker image only
+1. `docker compose build <image name>`
 
 
 ## Branches
