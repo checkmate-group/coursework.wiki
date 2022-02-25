@@ -3,8 +3,16 @@
 [Coursework Requirements](../tree/main/.git_assets/coursework_requirements.pdf)
 
 
-## How To Run Docker
+## Project Style Guide
+The codebase follows the Google JS Style Guide which can be found [here](https://google.github.io/styleguide/jsguide.html).
+Anyone developing the code **must** follow this guide to ensure the code follows the best practices throughout the project.
+
+
+## How to build and run the project first-time
 1. `docker-compose up --build`
+
+## How to rebuild specific docker image only
+1. `docker compose build <image name>`
 
 
 _Only needed for v1.0.0 (Sprint 1)_
