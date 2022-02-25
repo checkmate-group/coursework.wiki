@@ -4,8 +4,7 @@
 
 
 ## Project Style Guide
-The codebase follows the Google JS Style Guide which can be found [here](https://google.github.io/styleguide/jsguide.html).
-Anyone developing the code **must** follow this guide to ensure the code follows the best practices throughout the project.
+The codebase has a custom style guide which can be found within its dedicated page on the Wiki. It takes inspiration from the Google JS style guide which can be found [here](https://google.github.io/styleguide/jsguide.html).
 
 
 ## How to build and run the project first-time
