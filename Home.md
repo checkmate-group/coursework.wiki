@@ -18,8 +18,8 @@ _Warning: Old command usage for deprecated version_
 1. `docker compose build <image name>`
 
 
-# Travis CI
-[Travis CI](https://travis-ci.com)
+## Travis CI
+For unit testing we use [Travis CI](https://travis-ci.com)
 
 
 ## Branches
