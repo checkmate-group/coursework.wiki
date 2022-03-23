@@ -18,6 +18,10 @@ _Warning: Old command usage for deprecated version_
 1. `docker compose build <image name>`
 
 
+# Travis CI
+[Travis CI](https://travis-ci.com)
+
+
 ## Branches
 ### Main
 This branch is used for tracking the most recent commit. Every so often we merge the develop and main branches
