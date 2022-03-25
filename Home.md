@@ -7,7 +7,7 @@
 The codebase has a custom style guide which can be found within its dedicated page on the Wiki. It takes inspiration from the Google JS style guide which can be found [here](https://google.github.io/styleguide/jsguide.html).
 
 
-## How to build and run the project first-time
+## Building
 1. `docker-compose up --build`
 
 _Warning: Old command usage for deprecated version_
@@ -17,9 +17,8 @@ _Warning: Old command usage for deprecated version_
 ## How to rebuild specific docker image only
 1. `docker compose build <image name>`
 
-
-## Travis CI
-For unit testing we use [Travis CI](https://travis-ci.com)
+## Unit Tests
+1. `npm test`
 
 
 ## Branches
