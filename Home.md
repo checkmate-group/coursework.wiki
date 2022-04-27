@@ -4,7 +4,7 @@
 
 
 ## Project Style Guide
-The codebase has a custom style guide which can be found within its dedicated page on the Wiki. It takes inspiration from the Google JS style guide which can be found [here](https://google.github.io/styleguide/jsguide.html).
+The codebase has a custom style guide which can be found on its dedicated page on the Wiki. It takes inspiration from the Google JS style guide which can be found [here](https://google.github.io/styleguide/jsguide.html).
 
 
 ## Building
@@ -18,7 +18,7 @@ _Warning: Old command usage for deprecated version_
 1. `docker compose build <image name>`
 
 ## Unit Tests
-1. `npm test`
+1. `npm run cy:open`
 
 
 ## Branches
